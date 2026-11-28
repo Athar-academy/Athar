@@ -7016,8 +7016,8 @@
             ${allLessons.map((lesson, idx) => {
               const isDone = doneSet.has(idx);
               const k = imgKeys[idx] || 's4_hero';
-              const aiSrc = `lesson-thumbs/${k}.jpg`;
-              const thumbHtml = `<img src="${aiSrc}" alt="${lesson.name}" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" onerror="this.onerror=null;this.src='lesson-thumbs/s4_hero.jpg';" />`;
+              const aiSrc = `${k}.jpg`;
+              const thumbHtml = `<img src="${aiSrc}" alt="${lesson.name}" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" onerror="this.onerror=null;this.src='s4_hero.jpg';" />`;
               return `
               <div
                 class="journey-card ${lesson.available ? 'available' : 'locked'} ${isDone ? 'done' : ''}"
